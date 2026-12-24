@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <body style="background: url('{{ url_for('static', filename='image.jpg') }}') no-repeat center center fixed; background-size: cover;">
+  
+    <meta charset="UTF-8">
+    <title>Crop Recommendation System</title>
+    <style>
+    
+  
+     .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px; /* Control the maximum width */
+  width: 90%;         /* Responsive width */
+  margin: 0 auto;     /* Center it horizontally */
+  padding: 20px;      /* Add some internal spacing */
+}
+  
+
+    
+      .button-group {
+        display: flex;
+        flex-direction: row;
+        align-items: flex-end;
+        gap: 50px;
+        margin-left: 570px;
+      }
+  
+      .button-group button {
+        padding: 20px 20px;
+        font-size: 16px;
+      }
+
+    /* Top Navbar */
+    .navbar {
+      /* background-color: #006666; */
+      background-color: #0e0f0f;
+      color: white;
+      padding: 15px 20px;
+      font-size: 20px;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb {
+      background-color: #e0e0e0;
+      padding: 10px 20px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .breadcrumb a {
+      text-decoration: none;
+      color: #007bff;
+    }
+
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    /* Content */
+    .container {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #004d4d;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .tags {
+      margin-top: 20px;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #eee;
+      padding: 6px 12px;
+      margin: 5px 5px 0 0;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -100%;
+      width: 250px;
+      height: 100%;
+      background-color: #0e0f0f;
+      color: white;
+      padding: 60px 20px;
+      transition: left 0.3s;
+      z-index: 999;
+    }
+
+    .sidebar a {
+      display: block;
+      margin: 15px 0;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      background: none;
+      border: 2px solid white;
+      color: white;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-size: 18px;
+      z-index: 1000;
+    }
+
+    .show-sidebar {
+      left: 0;
+    }
+
+   
+  </style>
+
+</head>
+
+<body>
+
+  <div class="navbar">
+    CROP RECOMMENDATION SYSTEM 🌱
+    <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+  </div>
+
+  <div class="sidebar" id="sidebar">
+    <a class="nav-link active" href ='about.html'>ABOUT US</a>
+    <a href="#">NEWS</a>
+    <a class="nav-link active" href ='login.html'>LOGOUT</a>
+  </div>
+ 
+  
+  
+  <div class="container">
+      <p style="color: #090909;">
+          <strong>
+        Agriculture plays a critical role in the economy of many countries, especially in developing nations.
+        However, farmers often lack access to scientific methods for choosing the right crop based on environmental
+        and soil conditions. A crop recommendation and prediction system uses data analytics and machine learning
+        to analyze factors like soil type, moisture, pH, temperature, and rainfall to suggest the most suitable
+        crop for a particular region.
+        </strong>
+      </p>
+      </style>
+    </div>
+  
+  <div class="button-group">
+    <button onclick="location.href='predict.html'">Go For Predict</button>
+    <button onclick="location.href='search.html'">Go For Search</button>
+  </div>
+</div>
+  
+
+  
+  </body>
+
+
+</head>
+
+  <script>
+    function toggleSidebar() {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.toggle('show-sidebar');
+    }
+  </script>
+</body>
+</html>
+
+
